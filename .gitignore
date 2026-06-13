@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# VS Code
+.vscode/
+
+# Power BI temp files
+*.pbix.lock
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Processed Data
+data/processed/
+data/raw/
+
+# Logs
+*.log
